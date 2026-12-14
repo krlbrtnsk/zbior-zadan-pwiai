@@ -1,0 +1,5 @@
+tr, td, th{
+    border: 1.5px solid red;
+    color: white;
+    font-weight: normal;
+}
